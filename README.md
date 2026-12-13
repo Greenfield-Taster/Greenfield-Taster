@@ -1,7 +1,59 @@
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react) ![Esbuild](https://img.shields.io/badge/esbuild-%23FFCF00.svg?style=for-the-badge&logo=esbuild&logoColor=black) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![Semantic UI React](https://img.shields.io/badge/Semantic%20UI%20React-%2335BDB2.svg?style=for-the-badge&logo=SemanticUIReact&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![Webpack](https://img.shields.io/badge/webpack-%238DD6F9.svg?style=for-the-badge&logo=webpack&logoColor=black) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Appwrite](https://img.shields.io/badge/Appwrite-%23FD366E.svg?style=for-the-badge&logo=appwrite&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Fonts](https://img.shields.io/badge/Adobe%20Fonts-000B1D.svg?style=for-the-badge&logo=Adobe%20Fonts&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white)
-# 📊 GitHub Stats:
-![](https://nirzak-streak-stats.vercel.app/?user=Greenfield-Taster&theme=dark&hide_border=true)<br/>
+<div align="center">
 
+<a href="https://horbachov.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img alt="Anastasiia Horbachova — Full-Stack Software Engineer — horbachov.com" src="./assets/hero-dark.svg" width="100%" />
+  </picture>
+</a>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/marquee-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/marquee-light.svg" />
+  <img alt="Core Tech Stack: React 19, TypeScript, Node.js, PostgreSQL, MedusaJS, Three.js, Docker" src="./assets/marquee-dark.svg" width="100%" />
+</picture>
+
+<br />
+
+[![Live Portfolio](https://img.shields.io/badge/Portfolio-horbachov.com-F56F0D?style=for-the-badge&logo=cloudflarepages&logoColor=white)](https://horbachov.com)
+[![Resume PDF](https://img.shields.io/badge/Resume_/_CV-PDF-161616?style=for-the-badge&logo=adobeacrobatreader&logoColor=F56F0D)](https://horbachov.com/Anastasiia_Horbachova_FullStack.pdf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-anastasiia--horbachova-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anastasiia-horbachova)
+[![npm LaunchKit](https://img.shields.io/badge/npm-@greenfield--taster-CB3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/package/@greenfield-taster/launchkit-shop)
+[![Email](https://img.shields.io/badge/Email-horbachova.site%40gmail.com-262626?style=for-the-badge&logo=gmail&logoColor=FFB067)](mailto:horbachova.site@gmail.com)
+
+</div>
+
+---
+
+### ⚡ Who I Am & What I Build
+
+I’m a **Full-Stack Software Engineer** based in **Ludwigshafen am Rhein, Germany** (`3+ years` shipping production web applications in **React 19, TypeScript, Node.js, and PostgreSQL**). Most of my commercial work has been owning the entire product end-to-end — taking a raw business brief and shipping the storefront, backend APIs, database schema, and CI/CD pipeline.
+
+I focus on the engineering layers where real-world apps usually break:
+- **Payments & Webhooks** — HMAC-verified payment gateways, idempotent order-status synchronization, and refund workflows.
+- **Auth & API Reliability** — OAuth 2.0 + custom JWT access/refresh rotation (`httpOnly` cookies, silent `401` retry interceptors), OTP rate limiting, and unified caching layers over third-party carrier APIs.
+- **Real-Time & UI Craft** — Resilient WebSocket/SignalR chat (exponential-backoff reconnect, optimistic Redux state), interactive **Three.js / WebGL** scenes, and **430+ token WCAG-accessible** design systems.
+
+---
+
+### 🚀 Selected Projects & Open Source
+
+| Project | What It Is | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **[horbachov.com](https://horbachov.com)** | My interactive 3D portfolio with adaptive WebGL terrain (`high` / `low` / `still` GPU tiers), light/dark themes & **170 Vitest + 8 Playwright** tests. | `React 19` · `TypeScript` · `Three.js` · `GSAP` · `Vite` | [**Live Site ↗**](https://horbachov.com) · [Code](https://github.com/Greenfield-Taster/portfolio) |
+| **Just Sleep** | Production e-commerce store: 6 custom MedusaJS v2 modules, **20+ REST endpoints**, HMAC payment webhooks & **3 parcel carrier APIs** behind one cache layer. | `React 19` · `TypeScript` · `MedusaJS v2` · `Node.js` · `PostgreSQL` | [Case Study ↗](https://horbachov.com/#experience) |
+| **[LaunchKit](https://www.npmjs.com/package/@greenfield-taster/launchkit-shop)** | **1,400+ npm downloads.** Two open-source CLI generators scaffolding full React 19 storefronts & animated landings with **170+ auto-computed design tokens**. | `Node.js CLI` · `React 19` · `SCSS Tokens` · `Framer Motion` | [Shop npm ↗](https://www.npmjs.com/package/@greenfield-taster/launchkit-shop) · [Landing npm ↗](https://www.npmjs.com/package/@greenfield-taster/launchkit-landing)<br>[Shop Repo](https://github.com/Greenfield-Taster/LaunchKit-Shop) · [Landing Repo](https://github.com/Greenfield-Taster/LaunchKit-Landing) |
+| **[Unidragon 3D](https://unidragon.pages.dev)** | Wooden-puzzle store concept with procedural 3D laser-cut pieces, live browser 3D image cutter & **serverless WebRTC co-op jigsaw**. | `React 19` · `Three.js` · `R3F` · `TypeScript` · `WebRTC` | [**Live Demo ↗**](https://unidragon.pages.dev) · [Code](https://github.com/Greenfield-Taster/woodtrick) |
+| **[Kryla Nadii](https://kryla-nadii.pages.dev)** | Public platform for a special-education & rehabilitation centre: **430+ design tokens**, 42 fluid breakpoints & strict **WCAG/ARIA** keyboard/motion support. | `React 19` · `TypeScript` · `SCSS` · `Cloudflare Pages` | [**Live Site ↗**](https://kryla-nadii.pages.dev) |
+| **Cryptobit** | Crypto exchange with real-time **SignalR WebSocket** customer support chat (infinite scroll, read receipts, backoff reconnect) & B2B admin analytics. | `React` · `TypeScript` · `Redux Toolkit` · `SignalR` · `Docker` · `Azure` | [Frontend](https://github.com/Greenfield-Taster/cryptobit-2) · [ChatService](https://github.com/Greenfield-Taster/ChatService) |
+
+---
+
+<div align="center">
+
+**Open to full-time Software Engineering roles** — **Remote in Germany / EU** or **Hybrid in Rhein-Neckar & Rhein-Main** *(Ludwigshafen · Mannheim · Heidelberg · Mainz · Darmstadt · Frankfurt · Karlsruhe)*
+
+🌐 **[horbachov.com](https://horbachov.com)** &nbsp;·&nbsp; 📄 **[Download CV (PDF)](https://horbachov.com/Anastasiia_Horbachova_FullStack.pdf)** &nbsp;·&nbsp; 💼 **[LinkedIn](https://www.linkedin.com/in/anastasiia-horbachova)** &nbsp;·&nbsp; ✉️ **[horbachova.site@gmail.com](mailto:horbachova.site@gmail.com)**
+
+</div>

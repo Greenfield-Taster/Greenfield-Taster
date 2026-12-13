@@ -1,0 +1,216 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 348" width="920" height="348" role="img" aria-label="Anastasiia Horbachova — Full-Stack Software Engineer — horbachov.com">
+  <defs>
+    <radialGradient id="horizonGlow" cx="45%" cy="78%" r="58%">
+      <stop offset="0%" stop-color="#F56F0D" stop-opacity="0.22" />
+      <stop offset="52%" stop-color="#F56F0D" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#F3DECD" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="terrainFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F3DECD" stop-opacity="1" />
+      <stop offset="22%" stop-color="#F3DECD" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#F3DECD" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="ctaGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F56F0D" />
+      <stop offset="100%" stop-color="#FF852B" />
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="920" height="348" rx="16" />
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace; }
+
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.35; transform: scale(1.55); }
+      }
+      @keyframes blinkCursor {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes terrainFlow {
+        0% { transform: translateY(0px); }
+        100% { transform: translateY(22px); }
+      }
+      @keyframes waveFloatA {
+        0%, 100% { transform: translateX(0px) translateY(0px); }
+        50% { transform: translateX(-14px) translateY(-4px); }
+      }
+      @keyframes waveFloatB {
+        0%, 100% { transform: translateX(0px) translateY(0px); }
+        50% { transform: translateX(14px) translateY(3px); }
+      }
+      @keyframes starTwinkle {
+        0%, 100% { opacity: 0.25; }
+        50% { opacity: 0.95; }
+      }
+      @keyframes role1 {
+        0%, 28% { opacity: 1; transform: translateY(0); }
+        33%, 95% { opacity: 0; transform: translateY(-6px); }
+        100% { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes role2 {
+        0%, 30% { opacity: 0; transform: translateY(6px); }
+        35%, 62% { opacity: 1; transform: translateY(0); }
+        67%, 100% { opacity: 0; transform: translateY(-6px); }
+      }
+      @keyframes role3 {
+        0%, 64% { opacity: 0; transform: translateY(6px); }
+        69%, 95% { opacity: 1; transform: translateY(0); }
+        100% { opacity: 0; transform: translateY(-6px); }
+      }
+      @keyframes cardFloat {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-4px); }
+      }
+
+      .dot-core { transform-origin: 54px 44px; animation: pulseDot 2.4s ease-in-out infinite; }
+      .cursor { animation: blinkCursor 1.05s steps(1) infinite; }
+      .flow-grid { animation: terrainFlow 2.8s linear infinite; }
+      .wave-a { animation: waveFloatA 6.5s ease-in-out infinite; }
+      .wave-b { animation: waveFloatB 7.5s ease-in-out infinite; }
+      .twinkle-1 { animation: starTwinkle 3.2s ease-in-out infinite; }
+      .twinkle-2 { animation: starTwinkle 4.4s ease-in-out 1.1s infinite; }
+      .twinkle-3 { animation: starTwinkle 3.8s ease-in-out 2.1s infinite; }
+      .r1 { animation: role1 10.5s ease-in-out infinite; }
+      .r2 { animation: role2 10.5s ease-in-out infinite; }
+      .r3 { animation: role3 10.5s ease-in-out infinite; }
+      .code-card { animation: cardFloat 6s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="920" height="348" rx="16" fill="#F3DECD" />
+    <rect width="920" height="348" fill="url(#horizonGlow)" />
+
+    <!-- Starfield positioned in clear sky -->
+    <g fill="#8A5A36">
+      <circle class="twinkle-1" cx="24" cy="78" r="1.2" />
+      <circle class="twinkle-2" cx="272" cy="84" r="1.1" />
+      <circle class="twinkle-3" cx="458" cy="38" r="1.5" />
+      <circle class="twinkle-1" cx="446" cy="96" r="1.2" />
+      <circle class="twinkle-2" cx="492" cy="64" r="1.3" />
+      <circle class="twinkle-3" cx="670" cy="18" r="1.1" />
+      <circle class="twinkle-1" cx="842" cy="20" r="1.4" />
+      <circle class="twinkle-2" cx="898" cy="112" r="1.2" />
+      <circle class="twinkle-3" cx="478" cy="162" r="1.1" />
+    </g>
+
+    <!-- Animated Wireframe Terrain -->
+    <g opacity="0.72">
+      <line x1="188" y1="224" x2="-460" y2="365" stroke="#D66308" stroke-opacity="0.20" stroke-width="1" />
+      <line x1="222" y1="224" x2="-345" y2="365" stroke="#D66308" stroke-opacity="0.20" stroke-width="1" />
+      <line x1="256" y1="224" x2="-230" y2="365" stroke="#D66308" stroke-opacity="0.20" stroke-width="1" />
+      <line x1="290" y1="224" x2="-115" y2="365" stroke="#D66308" stroke-opacity="0.20" stroke-width="1" />
+      <line x1="324" y1="224" x2="0" y2="365" stroke="#D66308" stroke-opacity="0.20" stroke-width="1" />
+      <line x1="358" y1="224" x2="115" y2="365" stroke="#D66308" stroke-opacity="0.20" stroke-width="1" />
+      <line x1="392" y1="224" x2="230" y2="365" stroke="#D66308" stroke-opacity="0.20" stroke-width="1" />
+      <line x1="426" y1="224" x2="345" y2="365" stroke="#D66308" stroke-opacity="0.20" stroke-width="1" />
+      <line x1="460" y1="224" x2="460" y2="365" stroke="#D66308" stroke-opacity="0.20" stroke-width="1" />
+      <line x1="494" y1="224" x2="575" y2="365" stroke="#D66308" stroke-opacity="0.20" stroke-width="1" />
+      <line x1="528" y1="224" x2="690" y2="365" stroke="#D66308" stroke-opacity="0.20" stroke-width="1" />
+      <line x1="562" y1="224" x2="805" y2="365" stroke="#D66308" stroke-opacity="0.20" stroke-width="1" />
+      <line x1="596" y1="224" x2="920" y2="365" stroke="#D66308" stroke-opacity="0.20" stroke-width="1" />
+      <line x1="630" y1="224" x2="1035" y2="365" stroke="#D66308" stroke-opacity="0.20" stroke-width="1" />
+      <line x1="664" y1="224" x2="1150" y2="365" stroke="#D66308" stroke-opacity="0.20" stroke-width="1" />
+      <line x1="698" y1="224" x2="1265" y2="365" stroke="#D66308" stroke-opacity="0.20" stroke-width="1" />
+      <line x1="732" y1="224" x2="1380" y2="365" stroke="#D66308" stroke-opacity="0.20" stroke-width="1" />
+      <g class="flow-grid">
+        <line x1="-80" y1="228" x2="1000" y2="228" stroke="#C96A1B" stroke-opacity="0.14" stroke-width="1" />
+        <line x1="-80" y1="250" x2="1000" y2="250" stroke="#C96A1B" stroke-opacity="0.20" stroke-width="1" />
+        <line x1="-80" y1="272" x2="1000" y2="272" stroke="#C96A1B" stroke-opacity="0.28" stroke-width="1.1" />
+        <line x1="-80" y1="294" x2="1000" y2="294" stroke="#D66308" stroke-opacity="0.36" stroke-width="1.2" />
+        <line x1="-80" y1="316" x2="1000" y2="316" stroke="#D66308" stroke-opacity="0.46" stroke-width="1.3" />
+        <line x1="-80" y1="338" x2="1000" y2="338" stroke="#D66308" stroke-opacity="0.56" stroke-width="1.4" />
+      </g>
+      <path class="wave-a" d="M -30 262 Q 140 226, 300 254 T 620 246 T 950 258" fill="none" stroke="#C96A1B" stroke-opacity="0.35" stroke-width="1.4" />
+      <path class="wave-b" d="M -30 292 Q 180 258, 360 286 T 700 274 T 950 290" fill="none" stroke="#F56F0D" stroke-opacity="0.45" stroke-width="1.5" />
+      <rect x="0" y="218" width="920" height="44" fill="url(#terrainFade)" />
+    </g>
+
+    <!-- Status Pill -->
+    <rect x="38" y="28" width="382" height="32" rx="16" fill="rgba(37,33,28,0.05)" stroke="rgba(37,33,28,0.16)" stroke-width="1" />
+    <circle cx="54" cy="44" r="4.5" fill="#1F6F43">
+      <animate attributeName="r" values="4.5;10;4.5" dur="2.4s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.55;0;0.55" dur="2.4s" repeatCount="indefinite" />
+    </circle>
+    <circle class="dot-core" cx="54" cy="44" r="4" fill="#1F6F43" />
+    <text x="68" y="48.5" class="sans" font-size="12.5" font-weight="600" fill="#25211C">Available for work</text>
+    <circle cx="187" cy="44" r="1.8" fill="#5A4535" opacity="0.7" />
+    <text x="198" y="48.5" class="sans" font-size="12.5" font-weight="400" fill="#5A4535">Ludwigshafen am Rhein, Germany</text>
+
+    <!-- Display Name -->
+    <text x="40" y="92" class="mono" font-size="13" fill="#9A4400" letter-spacing="0.6">Hi, I’m</text>
+    <text x="38" y="138" class="sans" font-size="44" font-weight="800" fill="#25211C" letter-spacing="-1.1">Anastasiia</text>
+    <text x="38" y="183" class="sans" font-size="44" font-weight="800" fill="#25211C" letter-spacing="-1.1">Horbachova<tspan fill="#F56F0D">.</tspan></text>
+
+    <!-- Animated Cycling Role -->
+    <g>
+      <text x="40" y="215" class="sans r1" font-size="18" font-weight="700" fill="#F56F0D">Full-Stack Software Engineer</text>
+      <text x="40" y="215" class="sans r2" font-size="18" font-weight="700" fill="#F56F0D">React 19 &amp; TypeScript Engineer</text>
+      <text x="40" y="215" class="sans r3" font-size="18" font-weight="700" fill="#F56F0D">Node.js &amp; API Integrations Builder</text>
+    </g>
+
+    <!-- Terminal Line with Blinking Cursor -->
+    <text x="40" y="243" class="mono" font-size="13" fill="#5A4535">
+      <tspan fill="#F56F0D" font-weight="700">&gt;</tspan> Building React &amp; Node products end to end<tspan class="cursor" fill="#F56F0D" font-weight="700">_</tspan>
+    </text>
+
+    <!-- Portfolio CTA Button + Metric Chips -->
+    <rect x="40" y="268" width="194" height="40" rx="20" fill="url(#ctaGrad)" />
+    <text x="62" y="293" class="sans" font-size="13.5" font-weight="700" fill="#FFFFFF">Visit horbachov.com  ↗</text>
+
+    <rect x="246" y="268" width="96" height="40" rx="20" fill="#E9D4C3" stroke="rgba(37,33,28,0.16)" stroke-width="1" />
+    <text x="294" y="293" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#25211C"><tspan fill="#F56F0D" font-weight="800">3+</tspan> yrs exp</text>
+
+    <rect x="352" y="268" width="118" height="40" rx="20" fill="#E9D4C3" stroke="rgba(37,33,28,0.16)" stroke-width="1" />
+    <text x="411" y="293" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#25211C"><tspan fill="#F56F0D" font-weight="800">2</tspan> npm packages</text>
+
+    <!-- Floating Code Summary Card with Explicit Indentation -->
+    <g class="code-card">
+      <rect x="514" y="34" width="368" height="274" rx="14" fill="#E9D4C3" fill-opacity="0.94" stroke="rgba(37,33,28,0.16)" stroke-width="1.2" />
+      <circle cx="536" cy="55" r="4.5" fill="#E98B95" opacity="0.85" />
+      <circle cx="551" cy="55" r="4.5" fill="#FFB067" opacity="0.85" />
+      <circle cx="566" cy="55" r="4.5" fill="#1F6F43" opacity="0.85" />
+      <text x="862" y="59" text-anchor="end" class="mono" font-size="11.5" fill="#5A4535">anastasiia.ts</text>
+      <line x1="514" y1="72" x2="882" y2="72" stroke="rgba(37,33,28,0.16)" stroke-width="1" />
+
+      <text x="532" y="98" class="mono" font-size="12.6">
+        <tspan fill="#9A4400" font-weight="600">const</tspan>
+        <tspan fill="#25211C"> anastasiia = {</tspan>
+      </text>
+      <text x="550" y="121" class="mono" font-size="12.3">
+        <tspan fill="#3A2E25">location: </tspan>
+        <tspan fill="#1F6F43">'Ludwigshafen, DE'</tspan><tspan fill="#5A4535">,</tspan>
+      </text>
+      <text x="550" y="144" class="mono" font-size="12.3">
+        <tspan fill="#3A2E25">stack: </tspan>
+        <tspan fill="#25211C">[</tspan><tspan fill="#1F6F43">'React 19'</tspan><tspan fill="#5A4535">, </tspan><tspan fill="#1F6F43">'TS'</tspan><tspan fill="#5A4535">, </tspan><tspan fill="#1F6F43">'Node'</tspan><tspan fill="#25211C">]</tspan><tspan fill="#5A4535">,</tspan>
+      </text>
+      <text x="550" y="167" class="mono" font-size="12.3">
+        <tspan fill="#3A2E25">db: </tspan>
+        <tspan fill="#25211C">[</tspan><tspan fill="#1F6F43">'PostgreSQL'</tspan><tspan fill="#5A4535">, </tspan><tspan fill="#1F6F43">'MedusaJS'</tspan><tspan fill="#25211C">]</tspan><tspan fill="#5A4535">,</tspan>
+      </text>
+      <text x="550" y="190" class="mono" font-size="12.3">
+        <tspan fill="#3A2E25">craft: </tspan>
+        <tspan fill="#25211C">[</tspan>
+      </text>
+      <text x="568" y="212" class="mono" font-size="12.1">
+        <tspan fill="#1F6F43">'HMAC payment webhooks'</tspan><tspan fill="#5A4535">,</tspan>
+      </text>
+      <text x="568" y="233" class="mono" font-size="12.1">
+        <tspan fill="#1F6F43">'OAuth 2.0 &amp; JWT rotation'</tspan><tspan fill="#5A4535">,</tspan>
+      </text>
+      <text x="568" y="254" class="mono" font-size="12.1">
+        <tspan fill="#1F6F43">'WebSockets &amp; WCAG UI'</tspan>
+      </text>
+      <text x="550" y="275" class="mono" font-size="12.3">
+        <tspan fill="#25211C">]</tspan><tspan fill="#5A4535">,</tspan>
+      </text>
+      <text x="532" y="295" class="mono" font-size="12.6" fill="#25211C">}</text>
+    </g>
+
+    <rect x="0.5" y="0.5" width="919" height="347" rx="15.5" fill="none" stroke="#DEC3AD" stroke-width="1" />
+  </g>
+</svg>
